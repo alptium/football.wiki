@@ -29,6 +29,7 @@ The following individuals comprise the business case analysis team.  They are re
 * Project Lead - Manages the business case and project team - Branko Spalovic
 * Java Developer - Provides software support for the project - Branko Spalovic
 * Database Support - Provides database support - Nikita Obradovic
+* Project Advisor - Provides project advisement and support - Valentina Cupac
 
 # 3.	PROBLEM DEFINITION
 
