@@ -59,14 +59,23 @@ The main constraint that could be applied to the Alptium Football Project is tha
 
 ## 4.5	Major Project Milestones
 
-The following are the major project milestones with target dates identified at this time.  As the project planning moves forward and the schedule is developed, other milestones and their target completion dates will be added.
+The following are the major project milestones with target dates identified at this time.  As the project planning moves forward and the schedule is developed, this milestones and their target completion dates will be modified and updated.
 
 Milestones/Deliverables  	        
 
-* Project Charter - 28/02/2018
-* Project Plan Review and Completion - 28/02/2018
-* Sprint I Planning - 28/02/2018
+* Project Charter - 03/02/2018
+* Project Plan Review and Completion - 03/02/2018
+* Phase I - Creating the basic classes - 05/03/2018
+* Phase II - Creating and basic insert into the database - 31/03/2018
+* Phase III - Completing further application requirements - 30/04/2018
+* Phase IV - Creating forms - 31/05/2018
+* Phase V - Finishing and creating the final version of application - 30/06/2018 
 
 # 5	STRATEGIC ALIGNMENT
 
 The Alptium Football Project has strategic to provide accurate information which will be updated on time, always on daily basis.
+
+# 6     BENEFITS
+
+Like we said above the most benefits from Alptium Football application would have football fans, but also it is not negligible benefit that application could give to the football managers. For example, football managers could take a look on specific player's statistics during a time and in that way to see if he satisfies his criteria. Like managers, players could have the same benefits - maybe managers would call them based on information from Alptium Football. Applications like this could be very useful for this purposes.
+* 
