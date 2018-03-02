@@ -78,4 +78,3 @@ The Alptium Football Project has strategic to provide accurate information which
 # 6     BENEFITS
 
 Like we said above the most benefits from Alptium Football application would have football fans, but also it is not negligible benefit that application could give to the football managers. For example, football managers could take a look on specific player's statistics during a time and in that way to see if he satisfies his criteria. Like managers, players could have the same benefits - maybe managers would call them based on information from Alptium Football. Applications like this could be very useful for this purposes.
-* 
