@@ -38,20 +38,24 @@ The following presents the requirements that the project’s product, service or
 
 ## 4.1	TIMELINE
 
-* Project Plan Completed - 28/02/2018
-* Requirement Analysis Completed - 05/03/2018
-* Developed Prototype - 01/06/2018
-* System Development Completed - 30/06/2018
+Timeline | Due date
+-------- | --------
+Project Plan Completed | 28/02/2018
+Requirement Analysis Completed | 05/03/2018
+Developed Prototype | 01/06/2018
+System Development Completed | 30/06/2018
 
 ## 4.2	EXECUTIVE MILESTONES 
 
-* Project Charter - 03/02/2018
-* Project Plan Review and Completion - 03/02/2018
-* Phase I - Creating the basic classes - 05/03/2018
-* Phase II - Creating and basic insert into the database - 31/03/2018
-* Phase III - Completing further application requirements - 30/04/2018
-* Phase IV - Creating forms - 31/05/2018
-* Phase V - Finishing and creating the final version of application - 30/06/2018
+Milestone | Due date
+--------- | --------
+Project Charter | 03/02/2018
+Project Plan Review and Completion | 03/02/2018
+Phase I - Creating the basic classes | 05/03/2018
+Phase II - Creating and basic insert into the database | 31/03/2018
+Phase III - Completing further application requirements | 30/04/2018
+Phase IV - Creating forms | 31/05/2018
+Phase V - Finishing and creating the final version of application | 30/06/2018
 
 # 5       CONSTRAINTS AND RISKS
 
@@ -68,10 +72,13 @@ The risk could be a big competition, because there is a lot similar applications
 ## 6.1	ROLES AND RESPONSIBILITIES
 
 This section describes the key roles supporting the project:
-* Project Lead - Manages the business case and project team - Branko Spalovic
-* Java Developer - Provides software support for the project - Branko Spalovic
-* Database Support - Provides database support - Nikita Obradovic
-* Project Advisor - Provides project advisement and support - Valentina Cupac
+
+Role | Description | Name
+---- | ----------- | ----
+Project Lead | Manages the business case and project team | Branko Spalovic
+Java Developer | Provides software support for the project | Branko Spalovic
+Database Support | Provides database support | Nikita Obradovic
+Project Advisor | Provides project advisement and support | Valentina Cupac
 
 # 7	STAKEHOLDERS (INTERNAL AND EXTERNAL)
 
