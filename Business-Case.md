@@ -26,10 +26,12 @@ It would require very small technical performances which makes it very user frie
 
 The following individuals comprise the business case analysis team.  They are responsible for the analysis and creation of the Alptium Football business case.
 
-* Project Lead - Manages the business case and project team - Branko Spalovic
-* Java Developer - Provides software support for the project - Branko Spalovic
-* Database Support - Provides database support - Nikita Obradovic
-* Project Advisor - Provides project advisement and support - Valentina Cupac
+Role | Description | Name
+---- | ----------- | ----
+Project Lead | Manages the business case and project team | Branko Spalovic
+Java Developer | Provides software support for the project | Branko Spalovic
+Database Support | Provides database support | Nikita Obradovic
+Project Advisor | Provides project advisement and support | Valentina Cupac
 
 # 3.	PROBLEM DEFINITION
 
@@ -61,15 +63,15 @@ The main constraint that could be applied to the Alptium Football Project is tha
 
 The following are the major project milestones with target dates identified at this time.  As the project planning moves forward and the schedule is developed, this milestones and their target completion dates will be modified and updated.
 
-Milestones/Deliverables  	        
-
-* Project Charter - 03/02/2018
-* Project Plan Review and Completion - 03/02/2018
-* Phase I - Creating the basic classes - 05/03/2018
-* Phase II - Creating and basic insert into the database - 31/03/2018
-* Phase III - Completing further application requirements - 30/04/2018
-* Phase IV - Creating forms - 31/05/2018
-* Phase V - Finishing and creating the final version of application - 30/06/2018 
+Milestones/Deliverables | Due date
+----------------------- | --------        
+Project Charter | 03/02/2018
+Project Plan Review and Completion | 03/02/2018
+Phase I - Creating the basic classes | 05/03/2018
+Phase II - Creating and basic insert into the database | 31/03/2018
+Phase III - Completing further application requirements | 30/04/2018
+Phase IV - Creating forms | 31/05/2018
+Phase V - Finishing and creating the final version of application | 30/06/2018 
 
 # 5	STRATEGIC ALIGNMENT
 
